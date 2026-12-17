@@ -53,7 +53,6 @@ IndoSign/
 ├── src/
 ├── saved_models/
 ├── results/
-├── check_gpu.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
