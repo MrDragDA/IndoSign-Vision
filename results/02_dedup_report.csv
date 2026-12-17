@@ -1,0 +1,7 @@
+dataset,split,kept,near_duplicate,roboflow_augmented_copy
+dataset_a,test,430,36,0
+dataset_a,train,833,2421,6508
+dataset_a,valid,571,358,0
+dataset_b,test,1219,204,129
+dataset_b,train,2501,4184,4029
+dataset_b,valid,1619,1072,394

@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets
+datasets/
+
+# Temporary training files
+runs/
+*.cache
+
+# Application data and user submissions
+app/data/
+
+# Environment variables and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Compressed archives
+*.zip

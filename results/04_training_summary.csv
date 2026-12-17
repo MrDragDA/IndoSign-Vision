@@ -1,0 +1,5 @@
+model,epochs_run,best_val_map50,best_val_map50_95,train_minutes
+yolov8n_std,60,0.74598,0.68866,25.9
+yolov8s_std,50,0.75496,0.70212,37.6
+yolov8n_env,53,0.75558,0.69847,38.9
+yolov8s_env,52,0.75562,0.70396,68.0

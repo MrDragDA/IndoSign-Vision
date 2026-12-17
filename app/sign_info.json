@@ -1,0 +1,267 @@
+{
+  "balai pertolongan pertama": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "banyak anak anak": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "banyak tikungan pertama kanan": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "banyak tikungan pertama kiri": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "berhenti": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "dilarang belok kanan": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "dilarang belok kiri": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "dilarang berhenti": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "dilarang berjalan terus": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "dilarang masuk": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "dilarang mendahului": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "dilarang parkir": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "dilarang putar balik": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "gereja": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "hati hati": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "ikuti bundaran": {
+    "category": "Mandatory (Perintah)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "jalur penyebrangan": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "jalur sepeda": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "kecepatan maks. 30 km": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "kecepatan maks. 40 km": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "lajur kiri": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "lampu lalu lintas": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "larangan kecepatan 30km jam": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "larangan kecepatan 40km jam": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "larangan kendaraan mst 10 ton": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "larangan muatan 10 ton": {
+    "category": "Prohibition (Larangan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "masjid": {
+    "category": "Information (Petunjuk)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "pemberhentian bus": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "penyebrangan pejalan kaki": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "peringatan perlintasan kereta api": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "perintah ikuti bundaran": {
+    "category": "Mandatory (Perintah)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "perintah jalur penyebrangan": {
+    "category": "Mandatory (Perintah)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "perintah jalur sepeda": {
+    "category": "Mandatory (Perintah)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "perintah lajur kiri": {
+    "category": "Mandatory (Perintah)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "perintah pilih satu jalur": {
+    "category": "Mandatory (Perintah)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "persimpangan 3 prioritas": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "persimpangan 3 prioritas kanan": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "persimpangan 3 prioritas kiri": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "persimpangan 3 sisi kanan prioritas": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "persimpangan 3 sisi kiri": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "persimpangan 3 sisi kiri prioritas": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "persimpangan 4": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "persimpangan empat": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "pilih salah satu jalur": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "polisi tidur": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "pom bensin": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "putar balik": {
+    "category": "Unclassified",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "rumah sakit": {
+    "category": "Information (Petunjuk)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "spbu": {
+    "category": "Information (Petunjuk)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "tempat parkir": {
+    "category": "Information (Petunjuk)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "tikungan ganda pertama ke kanan": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "tikungan ganda pertama ke kiri": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  },
+  "tikungan ke kanan": {
+    "category": "Warning (Peringatan)",
+    "meaning": "TODO",
+    "description": "TODO"
+  }
+}

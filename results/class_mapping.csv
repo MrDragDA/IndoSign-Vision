@@ -1,0 +1,71 @@
+dataset,orig_id,orig_name,unified_name,keep
+dataset_a,0,Balai Pertolongan Pertama,balai pertolongan pertama,1
+dataset_a,1,Banyak Anak-Anak,banyak anak anak,1
+dataset_a,2,Dilarang Belok Kanan,dilarang belok kanan,1
+dataset_a,3,Dilarang Berhenti,dilarang berhenti,1
+dataset_a,4,Dilarang Berjalan Terus,dilarang berjalan terus,1
+dataset_a,5,Dilarang Masuk,dilarang masuk,1
+dataset_a,6,Dilarang Mendahului,dilarang mendahului,1
+dataset_a,7,Dilarang Parkir,dilarang parkir,1
+dataset_a,8,Dilarang Putar Balik,dilarang putar balik,1
+dataset_a,9,Gereja,gereja,1
+dataset_a,10,Hati-Hati,hati hati,1
+dataset_a,11,Jalur Penyebrangan,jalur penyebrangan,1
+dataset_a,12,Lampu Lalu Lintas,lampu lalu lintas,1
+dataset_a,13,Larangan Kecepatan - 30km-jam,larangan kecepatan 30km jam,1
+dataset_a,14,Larangan Kecepatan - 40km-jam,larangan kecepatan 40km jam,1
+dataset_a,15,Larangan Kendaraan MST - 10 Ton,larangan kendaraan mst 10 ton,1
+dataset_a,16,Masjid,masjid,1
+dataset_a,17,Pemberhentian Bus,pemberhentian bus,1
+dataset_a,18,Perintah Ikuti Bundaran,perintah ikuti bundaran,1
+dataset_a,19,Perintah Jalur Sepeda,perintah jalur sepeda,1
+dataset_a,20,Perintah Lajur Kiri,perintah lajur kiri,1
+dataset_a,21,Perintah Pilih Satu Jalur,perintah pilih satu jalur,1
+dataset_a,22,Persimpangan 3 Prioritas,persimpangan 3 prioritas,1
+dataset_a,23,Persimpangan 3 Sisi Kanan Prioritas,persimpangan 3 sisi kanan prioritas,1
+dataset_a,24,Persimpangan 3 Sisi Kiri Prioritas,persimpangan 3 sisi kiri prioritas,1
+dataset_a,25,Persimpangan Empat,persimpangan empat,1
+dataset_a,26,Putar Balik,putar balik,1
+dataset_a,27,Rumah Sakit,rumah sakit,1
+dataset_a,28,SPBU,spbu,1
+dataset_a,29,Tempat Parkir,tempat parkir,1
+dataset_b,0,Balai Pertolongan Pertama,balai pertolongan pertama,1
+dataset_b,1,Banyak Anak-Anak,banyak anak anak,1
+dataset_b,2,Banyak Tikungan Pertama Kanan,banyak tikungan pertama kanan,1
+dataset_b,3,Banyak Tikungan Pertama Kiri,banyak tikungan pertama kiri,1
+dataset_b,4,Berhenti,berhenti,1
+dataset_b,5,Dilarang Belok Kanan,dilarang belok kanan,1
+dataset_b,6,Dilarang Belok Kiri,dilarang belok kiri,1
+dataset_b,7,Dilarang Berhenti,dilarang berhenti,1
+dataset_b,8,Dilarang Masuk,dilarang masuk,1
+dataset_b,9,Dilarang Mendahului,dilarang mendahului,1
+dataset_b,10,Dilarang Parkir,dilarang parkir,1
+dataset_b,11,Dilarang Putar Balik,dilarang putar balik,1
+dataset_b,12,Gereja,gereja,1
+dataset_b,13,Hati-Hati,hati hati,1
+dataset_b,14,Ikuti Bundaran,ikuti bundaran,1
+dataset_b,15,Jalur Sepeda,jalur sepeda,1
+dataset_b,16,Kecepatan Maks. 30 km,kecepatan maks. 30 km,1
+dataset_b,17,Kecepatan Maks. 40 km,kecepatan maks. 40 km,1
+dataset_b,18,Lajur Kiri,lajur kiri,1
+dataset_b,19,Lampu Lalu Lintas,lampu lalu lintas,1
+dataset_b,20,Larangan Muatan - 10 ton,larangan muatan 10 ton,1
+dataset_b,21,Masjid,masjid,1
+dataset_b,22,Pemberhentian Bus,pemberhentian bus,1
+dataset_b,23,Penyebrangan Pejalan Kaki,penyebrangan pejalan kaki,1
+dataset_b,24,Peringatan Perlintasan Kereta Api,peringatan perlintasan kereta api,1
+dataset_b,25,Perintah Jalur Penyebrangan,perintah jalur penyebrangan,1
+dataset_b,26,Persimpangan 3 Prioritas,persimpangan 3 prioritas,1
+dataset_b,27,Persimpangan 3 Prioritas Kanan,persimpangan 3 prioritas kanan,1
+dataset_b,28,Persimpangan 3 Prioritas Kiri,persimpangan 3 prioritas kiri,1
+dataset_b,29,Persimpangan 3 Sisi Kiri,persimpangan 3 sisi kiri,1
+dataset_b,30,Persimpangan 4,persimpangan 4,1
+dataset_b,31,Pilih Salah Satu Jalur,pilih salah satu jalur,1
+dataset_b,32,Polisi Tidur,polisi tidur,1
+dataset_b,33,Pom Bensin,pom bensin,1
+dataset_b,34,Putar Balik,putar balik,1
+dataset_b,35,Rumah Sakit,rumah sakit,1
+dataset_b,36,Tempat Parkir,tempat parkir,1
+dataset_b,37,Tikungan Ganda Pertama Ke Kanan,tikungan ganda pertama ke kanan,1
+dataset_b,38,Tikungan Ganda Pertama Ke Kiri,tikungan ganda pertama ke kiri,1
+dataset_b,39,Tikungan Ke Kanan,tikungan ke kanan,1

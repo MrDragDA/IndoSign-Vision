@@ -1,0 +1,54 @@
+,train,valid,test,total
+balai pertolongan pertama,17,24,32,73
+banyak anak anak,58,71,52,181
+banyak tikungan pertama kanan,145,46,24,215
+banyak tikungan pertama kiri,204,63,34,301
+berhenti,11,33,30,74
+dilarang belok kanan,30,30,31,91
+dilarang belok kiri,87,39,23,149
+dilarang berhenti,65,61,54,180
+dilarang berjalan terus,40,19,14,73
+dilarang masuk,47,31,42,120
+dilarang mendahului,11,25,31,67
+dilarang parkir,69,61,48,178
+dilarang putar balik,55,54,52,161
+gereja,28,30,31,89
+hati hati,76,65,57,198
+ikuti bundaran,1,14,22,37
+jalur penyebrangan,39,21,14,74
+jalur sepeda,2,13,9,24
+kecepatan maks. 30 km,6,31,22,59
+kecepatan maks. 40 km,35,51,35,121
+lajur kiri,25,53,38,116
+lampu lalu lintas,49,47,46,142
+larangan kecepatan 30km jam,18,19,13,50
+larangan kecepatan 40km jam,36,30,16,82
+larangan kendaraan mst 10 ton,45,20,12,77
+larangan muatan 10 ton,11,28,34,73
+masjid,57,59,43,159
+pemberhentian bus,63,64,59,186
+penyebrangan pejalan kaki,111,52,25,188
+peringatan perlintasan kereta api,100,45,24,169
+perintah ikuti bundaran,5,10,13,28
+perintah jalur penyebrangan,21,38,42,101
+perintah jalur sepeda,3,6,13,22
+perintah lajur kiri,30,21,24,75
+perintah pilih satu jalur,16,13,12,41
+persimpangan 3 prioritas,40,47,50,137
+persimpangan 3 prioritas kanan,8,30,40,78
+persimpangan 3 prioritas kiri,19,41,37,97
+persimpangan 3 sisi kanan prioritas,32,24,15,71
+persimpangan 3 sisi kiri,109,42,27,178
+persimpangan 3 sisi kiri prioritas,27,31,11,69
+persimpangan 4,21,38,39,98
+persimpangan empat,54,27,15,96
+pilih salah satu jalur,25,40,15,80
+polisi tidur,50,29,18,97
+pom bensin,13,37,32,82
+putar balik,66,63,45,174
+rumah sakit,25,43,39,107
+spbu,26,35,18,79
+tempat parkir,37,51,38,126
+tikungan ganda pertama ke kanan,210,65,34,309
+tikungan ganda pertama ke kiri,209,66,35,310
+tikungan ke kanan,202,67,34,303

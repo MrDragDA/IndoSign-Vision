@@ -1,0 +1,71 @@
+dataset,name,train,valid,test,total
+dataset_a,Balai Pertolongan Pertama,306,39,14,359
+dataset_a,Banyak Anak-Anak,306,30,23,359
+dataset_a,Dilarang Belok Kanan,342,27,14,383
+dataset_a,Dilarang Berhenti,309,33,19,361
+dataset_a,Dilarang Berjalan Terus,336,26,17,379
+dataset_a,Dilarang Masuk,333,26,24,383
+dataset_a,Dilarang Mendahului,327,30,16,373
+dataset_a,Dilarang Parkir,342,32,13,387
+dataset_a,Dilarang Putar Balik,360,29,20,409
+dataset_a,Gereja,342,30,11,383
+dataset_a,Hati-Hati,336,30,12,378
+dataset_a,Jalur Penyebrangan,342,27,14,383
+dataset_a,Lampu Lalu Lintas,330,32,13,375
+dataset_a,Larangan Kecepatan - 30km-jam,333,29,15,377
+dataset_a,Larangan Kecepatan - 40km-jam,330,33,16,379
+dataset_a,Larangan Kendaraan MST - 10 Ton,348,26,13,387
+dataset_a,Masjid,318,28,22,368
+dataset_a,Pemberhentian Bus,297,37,19,353
+dataset_a,Perintah Ikuti Bundaran,336,31,14,381
+dataset_a,Perintah Jalur Sepeda,315,30,20,365
+dataset_a,Perintah Lajur Kiri,492,35,25,552
+dataset_a,Perintah Pilih Satu Jalur,345,26,14,385
+dataset_a,Persimpangan 3 Prioritas,333,26,18,377
+dataset_a,Persimpangan 3 Sisi Kanan Prioritas,321,33,15,369
+dataset_a,Persimpangan 3 Sisi Kiri Prioritas,315,39,11,365
+dataset_a,Persimpangan Empat,342,40,16,398
+dataset_a,Putar Balik,360,33,13,406
+dataset_a,Rumah Sakit,327,31,15,373
+dataset_a,SPBU,399,56,19,474
+dataset_a,Tempat Parkir,306,41,12,359
+dataset_b,Balai Pertolongan Pertama,251,67,41,359
+dataset_b,Banyak Anak-Anak,266,75,36,377
+dataset_b,Banyak Tikungan Pertama Kanan,170,49,24,243
+dataset_b,Banyak Tikungan Pertama Kiri,241,69,35,345
+dataset_b,Berhenti,264,76,38,378
+dataset_b,Dilarang Belok Kanan,273,83,39,395
+dataset_b,Dilarang Belok Kiri,180,47,25,252
+dataset_b,Dilarang Berhenti,280,79,44,403
+dataset_b,Dilarang Masuk,287,81,41,409
+dataset_b,Dilarang Mendahului,265,81,27,373
+dataset_b,Dilarang Parkir,279,88,43,410
+dataset_b,Dilarang Putar Balik,284,99,42,425
+dataset_b,Gereja,282,64,37,383
+dataset_b,Hati-Hati,286,75,57,418
+dataset_b,Ikuti Bundaran,253,84,44,381
+dataset_b,Jalur Sepeda,254,79,32,365
+dataset_b,Kecepatan Maks. 30 km,284,66,28,378
+dataset_b,Kecepatan Maks. 40 km,291,91,37,419
+dataset_b,Lajur Kiri,404,117,54,575
+dataset_b,Lampu Lalu Lintas,276,80,38,394
+dataset_b,Larangan Muatan - 10 ton,275,69,43,387
+dataset_b,Masjid,256,85,32,373
+dataset_b,Pemberhentian Bus,243,71,49,363
+dataset_b,Penyebrangan Pejalan Kaki,201,64,28,293
+dataset_b,Peringatan Perlintasan Kereta Api,193,53,25,271
+dataset_b,Perintah Jalur Penyebrangan,272,80,49,401
+dataset_b,Persimpangan 3 Prioritas,268,64,45,377
+dataset_b,Persimpangan 3 Prioritas Kanan,260,60,49,369
+dataset_b,Persimpangan 3 Prioritas Kiri,233,90,43,366
+dataset_b,Persimpangan 3 Sisi Kiri,190,49,29,268
+dataset_b,Persimpangan 4,293,77,49,419
+dataset_b,Pilih Salah Satu Jalur,276,101,26,403
+dataset_b,Polisi Tidur,136,40,20,196
+dataset_b,Pom Bensin,339,89,51,479
+dataset_b,Putar Balik,301,92,44,437
+dataset_b,Rumah Sakit,250,83,39,372
+dataset_b,Tempat Parkir,269,67,32,368
+dataset_b,Tikungan Ganda Pertama Ke Kanan,245,70,35,350
+dataset_b,Tikungan Ganda Pertama Ke Kiri,245,70,35,350
+dataset_b,Tikungan Ke Kanan,245,70,35,350

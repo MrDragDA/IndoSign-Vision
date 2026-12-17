@@ -1,0 +1,7 @@
+dataset,split,images,boxes,empty_images,missing_label_file,bad_lines,polygon_lines
+dataset_a,test,466,487,0,0,0,0
+dataset_a,train,9762,10128,0,0,0,0
+dataset_a,valid,929,965,0,0,0,0
+dataset_b,test,1552,1520,91,0,0,0
+dataset_b,train,10714,10360,735,0,0,0
+dataset_b,valid,3085,2994,209,0,0,0

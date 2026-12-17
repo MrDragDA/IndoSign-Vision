@@ -1,0 +1,18 @@
+{
+  "name": "yolov8n_std",
+  "minutes": 25.9,
+  "data": "combined",
+  "weights": "yolov8n.pt",
+  "hyp": {
+    "epochs": 60,
+    "imgsz": 640,
+    "batch": 16,
+    "patience": 15,
+    "workers": 4,
+    "seed": 42,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "degrees": 0.0,
+    "plots": true
+  }
+}
